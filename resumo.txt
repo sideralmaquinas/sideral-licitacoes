@@ -1,0 +1,34 @@
+
+Período: 2026-11-22 a 2026-12-05
+Editais lidos: 43.207
+Com perfil de laser (nota >= 3): 681 (1.6%)
+Valor estimado somado: R$ 557.629.124,09
+
+Por categoria:
+    237  Sinalização e comunicação visual
+    225  Decoração natalina e datas comemorativas
+    144  Premiação, troféus e brindes
+     23  Máquinas laser e laboratório maker (venda Sideral)
+     15  Material pedagógico e educação
+     13  Patrimônio e identificação
+     12  Metal: chapas, mobiliário urbano e serralheria
+      9  Acrílico, displays e expositores
+      3  Serviços de gravação e personalização
+
+Por máquina:
+    609  CO2/Fibra
+     36  Máquina
+     18  CO2
+     18  Fibra
+
+Top 10 estados:
+    114  SP
+     92  RS
+     84  MG
+     63  GO
+     60  SC
+     49  PR
+     41  BA
+     22  CE
+     16  PE
+     15  MT
